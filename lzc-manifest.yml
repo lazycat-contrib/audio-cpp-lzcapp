@@ -16,8 +16,8 @@ application:
         - src: file:///lzcapp/pkg/content/lazycat-injects/lzc-file-chooser-inject.js
 services:
   audio:
-    # upstream: ghcr.io/0xshug0/audio.cpp:full-vulkan-20261202-45773b1
-    image: ghcr.1ms.run/0xshug0/audio.cpp:full-vulkan-20261202-45773b1
+    # upstream: ghcr.io/0xshug0/audio.cpp:full-vulkan-20261203-4023c43
+    image: ghcr.1ms.run/0xshug0/audio.cpp:full-vulkan-20261203-4023c43
     # Container root can access the injected GPU and the persistent model directory
     # without depending on host-specific render/video group IDs.
     user: "0:0"
