@@ -1,5 +1,5 @@
 package: community.lazycat.app.audio-cpp
-version: 2027.1.1+4b3ff2c
+version: 2027.1.2+e1f9ed3
 name: audio.cpp
 description: "An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency."
 min_os_version: 1.5.0
